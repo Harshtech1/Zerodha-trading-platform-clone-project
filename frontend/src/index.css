@@ -14,6 +14,12 @@ code {
 
 .nav-link{
   margin-left: 40px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  transform: translateY(-2px);
+  color: #007bff !important;
 }
 
 #supportHero{
@@ -37,4 +43,58 @@ code {
   font-size: 20px;
   border-radius: 10px;
   border: none;
+}
+
+/* Custom animations */
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  filter: brightness(1.1);
+}
+
+.hover-link {
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.hover-link:hover {
+  padding-left: 10px;
+  color: #007bff !important;
+}
+
+.hover-link i {
+  transition: transform 0.3s ease;
+}
+
+.hover-link:hover i {
+  transform: translateX(5px);
+}
+
+img {
+  transition: all 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
 }

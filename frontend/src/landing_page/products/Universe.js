@@ -11,31 +11,31 @@ function Universe() {
         </p>
 
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn animate__delay-1s" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn animate__delay-2s" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn animate__delay-3s" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn animate__delay-4s" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <div className="col-4 p-3 mt-5">
-          <img src="media/images/smallcaseLogo.png" />
+          <img src="/images/smallcaseLogo.png" className="img-fluid animate__animated animate__zoomIn animate__delay-5s" />
           <p className="text-small text-muted">Thematic investment platform</p>
         </div>
         <button
-          className="p-2 btn btn-primary fs-5 mb-5"
+          className="p-2 btn btn-primary fs-5 mb-5 animate__animated animate__pulse animate__infinite"
           style={{ width: "20%", margin: "0 auto" }}
         >
           Signup Now

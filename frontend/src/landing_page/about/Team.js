@@ -13,8 +13,9 @@ function Team() {
       >
         <div className="col-6 p-3 text-center">
           <img
-            src="media/images/nithinKamath.jpg"
+            src="/images/nithinKamath.jpg"
             style={{ borderRadius: "100%", width: "50%" }}
+            className="img-fluid animate__animated animate__fadeIn"
           />
           <h4 className="mt-5">Nithin Kamath</h4>
           <h6>Founder, CEO</h6>

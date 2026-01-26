@@ -1,4 +1,4 @@
-import React, { useState, useContext } from "react";
+import React, { useState, useContext, useEffect } from "react";
 
 import axios from "axios";
 
@@ -13,12 +13,21 @@ import {
   MoreHoriz,
 } from "@mui/icons-material";
 
-import { watchlist } from "../data/data";
+import { watchlist as initialWatchlist } from "../data/data";
+import PieChart from "./pie_chart";
 import { DoughnutChart } from "./DoughnoutChart";
 
-const labels = watchlist.map((subArray) => subArray["name"]);
-
 const WatchList = () => {
+  const [watchlist, setWatchlist] = useState([]);
+
+  useEffect(() => {
+    axios.get("http://localhost:3002/allWatchlist").then((res) => {
+      setWatchlist(res.data);
+    });
+  }, []);
+
+  const labels = watchlist.map((stock) => stock["name"]);
+
   const data = {
     labels,
     datasets: [
@@ -92,6 +101,7 @@ const WatchList = () => {
         })}
       </ul>
 
+      <PieChart data={data} />
       <DoughnutChart data={data} />
     </div>
   );
@@ -114,12 +124,12 @@ const WatchListItem = ({ stock }) => {
     <li onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
       <div className="item">
         <p className={stock.isDown ? "down" : "up"}>{stock.name}</p>
-        <div className="itemInfo">
+        <div className="item-info">
           <span className="percent">{stock.percent}</span>
           {stock.isDown ? (
             <KeyboardArrowDown className="down" />
           ) : (
-            <KeyboardArrowUp className="down" />
+            <KeyboardArrowUp className="up" />
           )}
           <span className="price">{stock.price}</span>
         </div>
