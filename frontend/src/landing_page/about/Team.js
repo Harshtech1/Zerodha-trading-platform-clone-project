@@ -14,6 +14,7 @@ function Team() {
         <div className="col-6 p-3 text-center">
           <img
             src="/images/nithinKamath.jpg"
+            alt="Nithin Kamath - Founder, CEO"
             style={{ borderRadius: "100%", width: "50%" }}
             className="img-fluid animate__animated animate__fadeIn"
           />
@@ -32,8 +33,8 @@ function Team() {
           </p>
           <p>Playing basketball is his zen.</p>
           <p>
-            Connect on <a href="">Homepage</a> / <a href="">TradingQnA</a> /{" "}
-            <a href="">Twitter</a>
+            Connect on <a href="#">Homepage</a> / <a href="#">TradingQnA</a> /{" "}
+            <a href="#">Twitter</a>
           </p>
         </div>
       </div>

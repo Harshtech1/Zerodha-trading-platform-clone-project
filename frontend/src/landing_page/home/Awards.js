@@ -5,7 +5,7 @@ function Awards() {
     <div className="container mt-5">
       <div className="row">
         <div className="col-6 p-5">
-          <img src="/images/largestBroker.svg" className="img-fluid animate__animated animate__fadeInLeft" />
+          <img src="/images/largestBroker.svg" alt="Largest Stock Broker in India" className="img-fluid animate__animated animate__fadeInLeft" />
         </div>
         <div className="col-6 p-5 mt-5">
           <h1>Largest stock broker in India</h1>
@@ -41,7 +41,7 @@ function Awards() {
               </ul>
             </div>
           </div>
-          <img src="/images/pressLogos.png" style={{ width: "90%" }} className="img-fluid animate__animated animate__fadeInUp" />
+          <img src="/images/pressLogos.png" alt="Press logos featuring Zerodha" style={{ width: "90%" }} className="img-fluid animate__animated animate__fadeInUp" />
         </div>
       </div>
     </div>
